@@ -30,11 +30,3 @@ If you have Alipay, my Alipay is listed in the Chinese documents section. Thanks
 
 my paypal mial：hkiceflow@gmail.com
   ID:@hkiceflow
-  
-## Notice
-
-Due to encountering some disgusting people,i won't be keeping the latest version updated on GitHub..
-
-I'll keep it updated, but the version isn't the latest.
-
-I am a Chinese, if you need to install the latest version package, please download the QQ software, add my number:2861802420.**（free for foreigners, but not for Chinese）**Tell me you're saw it on github
