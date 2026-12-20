@@ -10,6 +10,10 @@
 
 A lot of GPU computation is used because the CPU’s operation principle makes it unsuitable for real-time video processing beyond decoding.
 
+## Version Status
+
+Because some of mpv’s underlying logic is difficult to modify, the latest version already achieves the best picture quality currently possible with mpv. A brand-new player is now under development, and it will deliver even better visual results.
+
 ## About This Package
 
 The version on GitHub is a lazy package, removing many unpreset and unnecessary algorithms. If needed, you can ask me for the complete package.
